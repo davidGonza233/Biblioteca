@@ -1,0 +1,184 @@
+[
+  {
+    "title": "titulo",
+    "author": "gabriel",
+    "isbn": "978-000-000-009-0",
+    "publicationDate": "14/10/2025",
+    "amount": 0
+  },
+  {
+    "title": "after-test",
+    "author": "after",
+    "isbn": "978-000-000-000-3",
+    "publicationDate": "05/05/1950",
+    "amount": 1
+  },
+  {
+    "title": "El Alquimista",
+    "author": "Paulo Coelho",
+    "isbn": "9780061122415",
+    "publicationDate": "01/01/1988",
+    "amount": 13
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "isbn": "9781451673319",
+    "publicationDate": "19/10/1953",
+    "amount": 7
+  },
+  {
+    "title": "titulo-modify",
+    "author": "autor modify",
+    "isbn": "978-000-000-000-0",
+    "publicationDate": "05/05/2024",
+    "amount": 5
+  },
+  {
+    "title": "Crónica de una muerte anunciada",
+    "author": "Gabriel García Márquez",
+    "isbn": "9780307387731",
+    "publicationDate": "01/03/1981",
+    "amount": 10
+  },
+  {
+    "title": "a",
+    "author": "autor",
+    "isbn": "9781000000000",
+    "publicationDate": "22/10/2025",
+    "amount": 2
+  },
+  {
+    "title": "El código Da Vinci",
+    "author": "Dan Brown",
+    "isbn": "9780307474271",
+    "publicationDate": "18/03/2003",
+    "amount": 9
+  },
+  {
+    "title": "It",
+    "author": "Stephen King",
+    "isbn": "9781501142970",
+    "publicationDate": "15/09/1986",
+    "amount": 4
+  },
+  {
+    "title": "Los pilares de la Tierra",
+    "author": "Ken Follett",
+    "isbn": "9780451225245",
+    "publicationDate": "01/10/1989",
+    "amount": 7
+  },
+  {
+    "title": "titulo",
+    "author": "autor",
+    "isbn": "978-000-030-000-3",
+    "publicationDate": "10/10/2025",
+    "amount": 2147483646
+  },
+  {
+    "title": "Los juegos del hambre",
+    "author": "Suzanne Collins",
+    "isbn": "9780439023481",
+    "publicationDate": "14/09/2008",
+    "amount": 20
+  },
+  {
+    "title": "tituprueba",
+    "author": "autor",
+    "isbn": "9785556668880",
+    "publicationDate": "05/05/2025",
+    "amount": 5
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "isbn": "9780441172719",
+    "publicationDate": "01/08/1965",
+    "amount": 11
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "isbn": "9780451524935",
+    "publicationDate": "08/06/1950",
+    "amount": 8
+  },
+  {
+    "title": "Libro",
+    "author": "Juan",
+    "isbn": "9780001812229",
+    "publicationDate": "28/10/2025",
+    "amount": 3
+  },
+  {
+    "title": "Libro",
+    "author": "Juan",
+    "isbn": "9780001812228",
+    "publicationDate": "28/10/2025",
+    "amount": 3
+  },
+  {
+    "title": "Libro",
+    "author": "Juan",
+    "isbn": "9780001812227",
+    "publicationDate": "28/10/2025",
+    "amount": 4
+  },
+  {
+    "title": "La sombra del viento",
+    "author": "Carlos Ruiz Zafón",
+    "isbn": "9788408172177",
+    "publicationDate": "17/04/2001",
+    "amount": 1000000021
+  },
+  {
+    "title": "cien",
+    "author": "autor",
+    "isbn": "978-000-080-000-0",
+    "publicationDate": "21/10/2025",
+    "amount": 1
+  },
+  {
+    "title": "Cien años de soledad",
+    "author": "Gabriel García Márquez",
+    "isbn": "978-0-307-47472-8",
+    "publicationDate": "30/05/1967",
+    "amount": 12
+  },
+  {
+    "title": "El nombre del viento",
+    "author": "Patrick Rothfuss",
+    "isbn": "978-84-672-2062-2",
+    "publicationDate": "27/03/2007",
+    "amount": 8
+  },
+  {
+    "title": "titulo",
+    "author": "autor",
+    "isbn": "9780001112225",
+    "publicationDate": "10/10/2025",
+    "amount": 1
+  },
+  {
+    "title": "El señor de los anillos",
+    "author": "J.R.R. Tolkien",
+    "isbn": "978-0-261-10238-5",
+    "publicationDate": "29/07/1954",
+    "amount": 5
+  },
+  {
+    "title": "quijote",
+    "author": "miguel",
+    "isbn": "9780001112226",
+    "publicationDate": "13/06/1951",
+    "amount": 76
+  },
+  {
+    "title": "Harry Potter y la piedra filosofal",
+    "author": "J.K. Rowling",
+    "isbn": "9788478884452",
+    "publicationDate": "26/06/1997",
+    "amount": 15
+  }
+]
